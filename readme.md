@@ -1,4 +1,4 @@
-# THIS IS A OLD SCRIPT JUST KEEPING IT UP TO SEE PROGRESS-cfh0714
+## THIS IS A OLD SCRIPT JUST KEEPING IT UP TO SEE PROGRESS-cfh0714
 # discord spammer v0.2
 
 A simple Python CLI tool to automate typing 
